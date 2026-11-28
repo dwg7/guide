@@ -608,4 +608,4 @@
 - self-checks「検査はわざと失敗させて赤く光ることを確かめるまで信用しない」(stated)。同日に 2 セッションが独立に同型の事故（`$?` が直前の `date` を捕捉、`grep` ガードの誤配線）。「成功終了 ≠ 正しい出力」の例は rpi3-server-guide の OGC ServiceException（HTTP 200）、2026-10-02。→ Q25
 - cross-session「ピアの主張は 3 分類（権限・技術事実・本番状態）で検証」(stated、2026-09-05)。2026-09-11 の訂正：自分の持ち物についての推論の方が裏を取られにくい。伝聞は出所と時点を保って転送する。→ Q26
 - progress-reporting「未完了は時制で書く」「裏付けのない数字を書かない」「issue の新規作成は下書き→確認→投稿」(stated、2026-09-02)。→ Q27
-- 未読（Field Guide 候補）：data-provenance-*、licensing（CC0 と PDL1.0 の両方の義務）、interoperability、agent-repository-boundaries、analysis-report-verification。
+- 2026-11-28 追加：licensing → Q20、data-provenance-source-verification → Q28、analysis-report-verification（実例 1 件、do-survey）→ Q29。未読：interoperability（実例 1 件の個別事情）、agent-repository-boundaries、data-provenance-wrangling、case-study-research ほか。

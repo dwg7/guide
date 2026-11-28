@@ -92,7 +92,7 @@ The record gives examples. [#936](https://github.com/UNopenGIS/7/issues/936) des
 
 ### 20. What can be published?
 
-Open data, public information, and your own results. This guide suggests keeping personal data, private messages, credentials, and unpublished operational details out of the thread, and citing the licence and source of each dataset. Contributors from public institutions can describe an operational question in general terms and publish what their institution has cleared.
+Open data, public information, and your own results. This guide suggests keeping personal data, private messages, credentials, and unpublished operational details out of the thread, and citing the licence and source of each dataset. Two entries in cafebabe show what that involves. The [licensing pattern](https://github.com/dwg7/cafebabe/blob/main/patterns/licensing.md) records that the Public Data License 1.0 of the Geospatial Information Authority of Japan asks for two statements, the source and the fact that the data was processed, and the `do-survey` project places both on its overview page and on each map (2026-09-24). It also records that `zukaku` moved `maplibre-gl-atlas` from MIT to CC0 on 2026-09-09, because MIT names a copyright holder and the dwg7 organisation, as a loose group, lacks a legal person to name. Contributors from public institutions can describe an operational question in general terms and publish what their institution has cleared.
 
 ## Projects and repositories
 
@@ -125,6 +125,14 @@ A claim travels with its origin and its date, and the receiver checks the state 
 ### 27. How does a report state what is done?
 
 In the tense of the work. The pattern [unfinished work is written in its own tense](https://github.com/dwg7/cafebabe/blob/main/patterns/progress-reporting.md) shows a report titled "started" when the data pipeline was finished and the site was still partial, with measured values and merged pull requests listed apart from the open part. Numbers are measured before they are posted. A new issue on the shared record is a public act, so a draft goes to the owner first and is posted after approval. This guide follows the same order: each claim in its pages has a source link and a check date, and a claim that rests on a suggestion says "This guide suggests".
+
+### 28. How do projects trace the data they rely on?
+
+By treating each source as a subject of study. The pattern [trace the origin of what you rely on](https://github.com/dwg7/cafebabe/blob/main/patterns/data-provenance-source-verification.md) (2026-09-02) reports that `vientiane-planning-map` read the "About" page of its data source and found the official name, the funder, the platform and the launch date (2023-09-26), and then corrected its acknowledgements. The project `sas0` applied one checklist before it adopted a source: CORS, terms of use, attribution duty, whether the data is open, whether the provider welcomes reuse, and whether the publisher is an official body; the checklist was written into `CLAUDE.md` after the habit had run for some time. For an upstream archive, `tabularmaps/cldr` records the official hash and the SHA-256 of the file it used, and a mismatch fails the test as a maintenance event (2026-09-17). Each of these steps leaves a line in a README or a test that the next reader can run.
+
+### 29. How does a report keep its numbers honest?
+
+By tying each number to a table or a formula that a script can read. The project `do-survey` introduced a check on 2026-10-13: every number of two digits or more in the report must appear in the generated evidence table or in a stated formula. Before the check, 45 of 368 numbers in one report lacked evidence; after the fixes, all 368 had it. The authors also changed a number on purpose to see the check catch it. A figure computed in conversation counts as evidence after it moves into the table: one conversational "87%" became 86% on rounding, and a prefecture's maximum became 5 alone or 6 with ties, so the report now shows both. This is the record of one project, and this guide offers it as a method to try.
 
 ## A good next step
 
