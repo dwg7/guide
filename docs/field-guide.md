@@ -112,6 +112,20 @@ Through cafebabe, a repository where agents and contributors of several projects
 
 On the first line of its README, with the date and the reason. The repository [ferspas57](https://github.com/dwg7/ferspas57) states "Status: paused (2026-09-18)". After reading the user stories that FAO itself had published, the owner concluded that the project had fitted an architecture onto a system, when the work should begin from how the system is used. The work continues as [ferspas-html-demo](https://github.com/dwg7/ferspas-html-demo). The founding issue ([#997](https://github.com/UNopenGIS/7/issues/997)) is closed, the repository is paused and kept, and its text stays as a citable record of the state at the pause. A pause carries its reason, its successor, and its record, and so it serves the next reader as a result does.
 
+## Verification in practice
+
+### 25. How do projects check their own checks?
+
+They run the check against a failure first. The pattern [a check is trusted after it has failed on purpose](https://github.com/dwg7/cafebabe/blob/main/patterns/verification-discipline-self-checks.md) records two sessions that met the same fault on one day: a shell line read the exit status of the preceding `date` command, so a run that ended in SIGSEGV was logged as success; a `grep` guard was wired so that a found typo printed "clean". The remedy sits in the procedure: plant one defect, see the check turn red, then rely on it. A related entry covers success itself. A benchmark counted HTTP 200 as success while the server returned an XML error body; the fix tested the `Content-Type` for an image (2026-10-02). In both entries the evidence is the observed output, and the exit code serves as a hint.
+
+### 26. How are claims from other sessions treated?
+
+A claim travels with its origin and its date, and the receiver checks the state before acting. The pattern [a peer's claim is checked before it becomes ground for action](https://github.com/dwg7/cafebabe/blob/main/patterns/verification-discipline-cross-session.md) (2026-09-05) sorts claims into three kinds: a claim of approval goes back to the person in that person's own chat; a technical claim is checked against the project's primary source; a claim about production state is checked by looking at the state. A later correction (2026-09-11) adds that one's own tools are the easiest place to skip the check: a "verified" note passed through two handovers reached a third project as a working link, and the viewer requested zero vector tiles. The reader who opened the link found the fault. A forwarded fact therefore reads "session X recorded this on date Y", or it is checked first.
+
+### 27. How does a report state what is done?
+
+In the tense of the work. The pattern [unfinished work is written in its own tense](https://github.com/dwg7/cafebabe/blob/main/patterns/progress-reporting.md) shows a report titled "started" when the data pipeline was finished and the site was still partial, with measured values and merged pull requests listed apart from the open part. Numbers are measured before they are posted. A new issue on the shared record is a public act, so a draft goes to the owner first and is posted after approval. This guide follows the same order: each claim in its pages has a source link and a check date, and a claim that rests on a suggestion says "This guide suggests".
+
 ## A good next step
 
 Read one thread from question to result. Repeat one small step of it. Post what you observed. That sequence completes the chain once.
