@@ -54,3 +54,13 @@ dwg7 の公開ガイド（GitHub Pages、`main` の `/docs`、公開 URL は htt
 - `priority/*` の閉じるまでの中央値: MUST 14 日、SHOULD 23 日、MAY 32 日。
 - 非公開のリポジトリ: `m3xx-fleet-ops`（guide は公開の `m3xx-fleet` にリンク）。リンクの前に `git ls-remote` で匿名に読めることを確認する。
 - ferspas57 は 2026-09-18 から停止（README の冒頭に理由）。
+
+## メンテナンスレビュー（2026-12-16）
+
+新しいコンテナで実施。ローカルの `miso/source/`（issues.json、Qiita）は消えている。必要なら本書の再生成手順で作り直す。
+
+- 確認済み：内部リンク切れ 0、外部（GitHub 以外）のリンクは 200、docs の dwg7 org リポジトリ 20 件の clone と、`blob/main/...` 先のファイル 0 件欠落、front matter 全ページ、`DWG7` 表記 0、Jekyll ビルド成功（jekyll 3.10.0 とプラグインを `gem install` した）。
+- GitHub の HTML ページは、この環境のプロキシが 403 を返すため、Issue のリンクは確認できていない（clone で確認できる範囲のみ）。
+- 事実のずれ：cvalda の D21（2026-11-30）で全国版 bvmap-koicha へ移行。monthly-snapshot の cvalda 例に更新行を追加した。`PROJECTS.md` は 2026-11-21 以降変更なし（dwg7 org 27 件のまま）。
+- README の否定形と古くなった Pages の説明を直した。
+- 未了：Issue の更新分の取り込み（1 番）は変わらず最優先。2026-11-18 以降の Issue を、ユーザーのエクスポート待ち。

@@ -1,6 +1,6 @@
 # dwg7 Guide
 
-This repository hosts the public dwg7 Access Layer: a practical guide for understanding the UN Open GIS Initiative Domain Working Group 7 (dwg7), finding a suitable first path, and trying a small, visible experiment without reducing the work to recruitment or governance content.
+This repository hosts the public dwg7 Access Layer: a practical guide for understanding the UN Open GIS Initiative Domain Working Group 7 (dwg7), finding a suitable first path, and trying a small, visible experiment. The guide keeps its work distinct from recruitment and governance content.
 
 ## Public site
 
@@ -9,7 +9,7 @@ This repository hosts the public dwg7 Access Layer: a practical guide for unders
 
 ## Repository purpose
 
-This repository is not a membership portal, an organization chart, or a roadmap for one product. It is a public access layer for explaining the context, culture, and entry points for engaging with dwg7 in a way that remains useful over time.
+This repository is a public access layer for explaining the context, culture, and entry points for engaging with dwg7 in a way that remains useful over time.
 
 ## Source location
 
@@ -44,8 +44,8 @@ This site is designed for GitHub Pages using the repository's `main` branch and 
 3. Branch: `main`
 4. Folder: `/docs`
 
-This repository does not create a `docs/CNAME` file. The custom domain is assumed to be managed by the organization-level Pages configuration rather than by the repository itself.
+The repository keeps `docs/CNAME` absent: the organization-level Pages configuration manages the custom domain.
 
 ## AGENTS guidance
 
-[AGENTS.md](AGENTS.md) is the permanent editorial and maintenance guide for this repo. It defines the working stance: help people understand dwg7, connect to it, and try small, visible experiments without building a gatekeeping or recruitment layer.
+[AGENTS.md](AGENTS.md) is the permanent editorial and maintenance guide for this repo. It defines the working stance: help people understand dwg7, connect to it, and try small, visible experiments, and it keeps the access layer free of gatekeeping and recruitment.
