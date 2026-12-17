@@ -75,9 +75,16 @@ This entry comes from a report posted on 2026-11-25. It continues an earlier tes
 
 ### Also active in November 2026
 
-- The 2026 training lectures for the surveying course ran on 2026-11-25 ([#1010](https://github.com/UNopenGIS/7/issues/1010), closed on 2026-11-26 with the note "carried out"). The thread [#976](https://github.com/UNopenGIS/7/issues/976) stays open for 2026-11-26 and 2026-12-14, and lists the Raspberry Pi units assigned to the trainees' countries.
+- The 2026 training lectures for the surveying course ran on 2026-11-25 ([#1010](https://github.com/UNopenGIS/7/issues/1010), closed on 2026-11-26 with the note "carried out"). The thread [#976](https://github.com/UNopenGIS/7/issues/976) covered the lectures of 2026-11-25, 2026-11-26, and 2026-12-14, listed the Raspberry Pi units assigned to the trainees' countries, and closed on 2026-12-15 with thanks for the completed year (checked 2026-12-17).
 - A semantic search over a large public catalogue, and a companion that builds raster tiles from the same catalogue with user-defined functions, closed on 2026-11-26 at their author's decision ([#1014](https://github.com/UNopenGIS/7/issues/1014), [#1013](https://github.com/UNopenGIS/7/issues/1013)).
 - A study of high-resolution drone imagery as PMTiles closed "for now" on 2026-11-26 ([#1023](https://github.com/UNopenGIS/7/issues/1023)). A candidate prompt for converting a national transformation-parameter file to a PROJ grid was posted in the open thread [#740](https://github.com/UNopenGIS/7/issues/740).
+
+### Follow-up in December 2026 (checked 2026-12-17)
+
+- On 2026-12-15, the convener closed four threads whose work moved into repositories or paused: a camera-path module ([#1041](https://github.com/UNopenGIS/7/issues/1041), "closed for now"), the question of an npm organisation for the group ([#1040](https://github.com/UNopenGIS/7/issues/1040), "dormant for now"), a test of PMTiles-packed city models ([#1039](https://github.com/UNopenGIS/7/issues/1039)), and the mapping project of a historic district ([#873](https://github.com/UNopenGIS/7/issues/873)). The closing note of #1039 records the lesson of the workstream: for three-dimensional city models in MapLibre GL JS, MapLibre Tile version 2 serves well.
+- The weekly meetup of 2026-12-29 is a year-end break, and the next session is 2027-01-05, as the convener wrote in [#1044](https://github.com/UNopenGIS/7/issues/1044).
+- The meetup threads of December show one theme from several angles: a contributor presented a tile scheme of equal-area cells ([#1042](https://github.com/UNopenGIS/7/issues/1042)), and a second contributor published a plugin for it in the same week. A convener's comment in the same thread notes that the older web projection stayed the default because interoperability outweighed accuracy, and proposes to decide each use case from measurements.
+- Still open: the drone orthophoto thread ([#1036](https://github.com/UNopenGIS/7/issues/1036)), the transformation-parameter thread ([#740](https://github.com/UNopenGIS/7/issues/740)), and a thread on open point-cloud data of a city ([#830](https://github.com/UNopenGIS/7/issues/830)), whose latest comment (2026-12-04) lists the data, the licence conditions, and the limits of a splat made from a point cloud.
 
 ## 4. Writing rules for entries
 

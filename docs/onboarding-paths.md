@@ -106,7 +106,7 @@ The operational question, the real constraint, and the sense of what a decision 
 
 1. Read [#575](https://github.com/UNopenGIS/7/issues/575), which prepares one computer for each participant of an international training course.
 2. Read [#254](https://github.com/UNopenGIS/7/issues/254), a first conversation with a mission's GIS staff, from scheduling to minutes.
-3. Read [#976](https://github.com/UNopenGIS/7/issues/976), the open thread for the 2026 training lectures. The lecture of 2026-11-25 took place, and [#1010](https://github.com/UNopenGIS/7/issues/1010) closed on 2026-11-26 with the note "carried out".
+3. Read [#976](https://github.com/UNopenGIS/7/issues/976), the thread for the 2026 training lectures. The lecture of 2026-11-25 took place, [#1010](https://github.com/UNopenGIS/7/issues/1010) closed on 2026-11-26 with the note "carried out", and #976 closed on 2026-12-15 with thanks for the completed series (checked 2026-12-17).
 
 ### A small first contribution
 

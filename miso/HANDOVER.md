@@ -64,3 +64,6 @@ dwg7 の公開ガイド（GitHub Pages、`main` の `/docs`、公開 URL は htt
 - 事実のずれ：cvalda の D21（2026-11-30）で全国版 bvmap-koicha へ移行。monthly-snapshot の cvalda 例に更新行を追加した。`PROJECTS.md` は 2026-11-21 以降変更なし（dwg7 org 27 件のまま）。
 - README の否定形と古くなった Pages の説明を直した。
 - 未了：Issue の更新分の取り込み（1 番）は変わらず最優先。2026-11-18 以降の Issue を、ユーザーのエクスポート待ち。
+
+## Issue 更新の取り込み（2026-12-17）
+ユーザーが `updated:>=2026-11-01` の JSON を**チャット本文**に貼り付けた（ファイルではない）。直接読み、`/traces/issues-update-2026-12-16`（miso/dwg7.md）にまとめ、Monthly Snapshot と onboarding-paths の #976 を直した。`merge_issues.py` は未実行（ファイル化されていないため）。次回は、添付ファイルで受け取る。
