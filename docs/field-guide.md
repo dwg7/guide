@@ -36,7 +36,7 @@ They label it. In [#567](https://github.com/UNopenGIS/7/issues/567), a contribut
 
 ### 7. How are errors handled?
 
-They are corrected in the thread where they appeared, with the reason. In #1003, the author confirmed that an earlier explanation about environment variables was wrong, restated the finding, and fixed the written guide. In #642, a superseded plan stays visible as struck-through text. A visible correction raises trust in the claims around it.
+They are corrected in the thread where they appeared, with the reason. In #1003, the author confirmed that an earlier explanation about environment variables was wrong, restated the finding, and fixed the written guide. In #642, a superseded plan stays visible as struck-through text. In [#1037](https://github.com/UNopenGIS/7/issues/1037), the owner posted a long technical review drafted with AI assistance on 2026-11-26. One day later (2026-11-27), a comment in the same thread labelled those figures as estimates to read as hypotheses, and replaced two of the claims with checked facts: the receiver turned out to be a u-blox 7 ROM chip, so its settings vanish at power-off, and differences taken after quantizing integers carry zero accumulated error, which the owner planned to test on real logs. The thread closed on 2026-11-30 because the work continued in its own repository. A visible correction raises trust in the claims around it.
 
 ### 8. How do contributors explain a design?
 
